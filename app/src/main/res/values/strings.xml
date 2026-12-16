@@ -434,6 +434,10 @@
     <string name="url_source" translatable="false">https://github.com/lazzurs/phonetrack-android</string>
     <string name="url_issues" translatable="false">https://github.com/lazzurs/phonetrack-android/issues</string>
     <string name="url_license" translatable="false">https://github.com/lazzurs/phonetrack-android/blob/main/LICENSE</string>
+    <!-- New names avoid the original URLs overridden by the locale files. -->
+    <string name="url_source_fork" translatable="false">https://github.com/lazzurs/phonetrack-android</string>
+    <string name="url_issues_fork" translatable="false">https://github.com/lazzurs/phonetrack-android/issues</string>
+    <string name="url_license_fork" translatable="false">https://github.com/lazzurs/phonetrack-android/blob/main/LICENSE</string>
     <!-- the original app's translators, credited on the About screen -->
     <string name="url_translations" translatable="false">https://crowdin.com/project/phonetrack/</string>
     <!-- a new name, not url_translations: the locale files override that one with the Crowdin link -->

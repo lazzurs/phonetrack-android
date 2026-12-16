@@ -26,7 +26,7 @@ public class AboutFragmentLicenseTab extends Fragment {
 
     //@OnClick(R.id.about_app_license_button)
     void openLicense() {
-        startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.url_license))));
+        startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.url_license_fork))));
     }
 
     @Override
